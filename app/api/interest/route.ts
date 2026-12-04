@@ -72,19 +72,11 @@ export async function POST(req: NextRequest) {
           hey ${firstName} ✧
         </p>
         <p style="font-size:16px;line-height:1.6;color:#f2eefa;margin:0 0 16px;">
-          you're on our radar. we'll send a reminder before it starts.
+          you're on the list. PRISM Art Week wrapped for 2026 — we'll email you if it comes back with new dates.
         </p>
         <p style="font-size:16px;line-height:1.6;color:#9c92b0;margin:0 0 28px;">
-          no homework, no prep — just show up when the time comes. or don't. just come.
+          no homework, no prep. nothing to do until then.
         </p>
-
-        <!-- reminder block -->
-        <div style="background:#1a1622;border:1px solid #2c2638;padding:20px 20px;margin-bottom:28px;">
-          <p style="margin:0 0 10px;font-size:13px;color:#d9b96a;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;">quick reminder</p>
-          <p style="margin:0 0 6px;font-size:15px;color:#f2eefa;">JUL 13–17 · MON–FRI · 11AM–2PM</p>
-          <p style="margin:0 0 6px;font-size:15px;color:#f2eefa;">David's United Church of Christ, Canal Winchester, OH</p>
-          <p style="margin:0;font-size:15px;color:#f2eefa;">everyone gets a free journal · attending = entry for $50</p>
-        </div>
 
         <!-- community invite -->
         <div style="background:#1a1622;border:1px solid #2c2638;padding:24px;margin-bottom:28px;text-align:center;">

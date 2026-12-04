@@ -55,7 +55,7 @@ function InterestForm() {
           ✧ you&apos;re on our radar ✧
         </p>
         <p style={{ color: MUTED, marginTop: 8, fontSize: 15 }}>
-          or don&apos;t wait — just show up.
+          we&apos;ll write when there&apos;s news.
         </p>
       </div>
     );
@@ -167,7 +167,7 @@ export default function PrismPage() {
         }}
       >
         <div style={{ fontSize: 15, color: LILAC, letterSpacing: "0.2em" }}>
-          ✧ FREE · AGES 13–19 · NO SIGN-UP NEEDED ✧
+          ✧ THAT&apos;S A WRAP · SUMMER 2026 ✧
         </div>
         <div
           style={{
@@ -180,7 +180,7 @@ export default function PrismPage() {
           PRISM
         </div>
         <div style={{ fontSize: "clamp(18px,3vw,26px)", fontStyle: "italic", color: MUTED }}>
-          do <span style={{ textDecoration: "line-through" }}>nothing</span> art this summer.
+          we did <span style={{ textDecoration: "line-through" }}>nothing</span> art this summer.
         </div>
         <div
           style={{
@@ -190,41 +190,26 @@ export default function PrismPage() {
             marginTop: 6,
           }}
         >
-          JUL 13–17 · MON–FRI · 11AM–2PM
+          JUL 13–17, 2026 · MON–FRI
           <br />
           David&apos;s UCC · Canal Winchester
         </div>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 14, marginTop: 12, alignItems: "center" }}>
-          <a
-            href="sms:6146474554"
-            style={{
-              textDecoration: "none",
-              background: LILAC,
-              color: INK,
-              fontWeight: 700,
-              fontSize: 16,
-              padding: "14px 26px",
-              display: "inline-block",
-            }}
-          >
-            text to join → 614-647-4554
-          </a>
-          <div style={{ fontSize: 15, color: MUTED2, fontStyle: "italic" }}>
-            or don&apos;t. just show up.
-          </div>
+        <div style={{ fontSize: 16, color: MUTED, lineHeight: 1.7, marginTop: 6, maxWidth: 620 }}>
+          PRISM Art Week was a free week of art for teens 13–19. it&apos;s done for this year —
+          thank you to everyone who showed up and made something.
         </div>
       </div>
 
       {/* activities */}
       <div style={{ padding: "40px clamp(20px,6vw,64px)", borderTop: `1px solid ${BORDER}` }}>
         <div style={{ fontSize: 14, color: "#8f86a0", letterSpacing: "0.18em", marginBottom: 20 }}>
-          WHAT&apos;S THERE
+          WHAT WAS THERE
         </div>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "14px 34px", maxWidth: 820 }}>
           {["photography", "leathermaking", "gaming", "watercolor", "creative writing", "culture talks"].map(
             (item) => (
               <span key={item} style={{ fontSize: "clamp(18px,2.6vw,24px)" }}>
-                ☐ {item}
+                ☑ {item}
               </span>
             )
           )}
@@ -255,11 +240,14 @@ export default function PrismPage() {
           }}
         >
           <div style={{ fontSize: 15, color: "#8f86a0", letterSpacing: "0.16em" }}>
-            EVERYONE WHO SHOWS UP GETS
+            EVERYONE WHO SHOWED UP GOT
           </div>
           <div style={{ fontSize: 24, color: TEXT }}>a free FeelingsUnplugged journal</div>
         </div>
-        <div
+        <a
+          href="https://www.feelingsunplugged.com/the-book"
+          target="_blank"
+          rel="noopener noreferrer"
           style={{
             flex: 1,
             minWidth: 260,
@@ -269,70 +257,29 @@ export default function PrismPage() {
             display: "flex",
             flexDirection: "column",
             gap: 10,
+            textDecoration: "none",
           }}
         >
           <div style={{ fontSize: 15, color: "#8f86a0", letterSpacing: "0.16em" }}>
-            ATTENDING = ENTERED TO WIN
+            MISSED IT? WANT THE JOURNAL?
           </div>
           <div style={{ fontSize: 24, color: TEXT }}>
-            a shot at{" "}
             <span style={{ background: GOLD, color: INK, fontWeight: 700, padding: "2px 10px" }}>
-              $50
+              get the book →
             </span>
           </div>
-        </div>
+        </a>
       </div>
 
       {/* stay in the loop */}
       <div style={{ padding: "40px clamp(20px,6vw,64px)", borderTop: `1px solid ${BORDER}` }}>
         <div style={{ fontSize: 14, color: "#8f86a0", letterSpacing: "0.18em", marginBottom: 16 }}>
-          KEEP ME POSTED
+          THE NEXT ONE
         </div>
         <p style={{ color: MUTED, fontSize: 15, margin: "0 0 20px", maxWidth: 420, lineHeight: 1.6 }}>
-          drop your name and email — we&apos;ll send a reminder before it starts. zero commitment.
+          want to hear if PRISM comes back? drop your name and email — we&apos;ll only write when there are dates. zero commitment.
         </p>
         <InterestForm />
-      </div>
-
-      {/* artfight teaser */}
-      <div
-        style={{
-          padding: "44px clamp(20px,6vw,64px)",
-          borderTop: `1px solid ${BORDER}`,
-          display: "flex",
-          flexWrap: "wrap",
-          gap: 28,
-          alignItems: "center",
-          background: "#14111a",
-        }}
-      >
-        <div style={{ flex: 1, minWidth: 260, display: "flex", flexDirection: "column", gap: 10 }}>
-          <div style={{ fontSize: 15, color: LILAC, letterSpacing: "0.16em" }}>
-            ✧ COMING THIS FALL ✧
-          </div>
-          <div style={{ fontFamily: archivo, fontSize: "clamp(32px,5vw,52px)", lineHeight: 0.95, color: TEXT }}>
-            ARTFIGHT
-          </div>
-          <div style={{ fontSize: 16, fontStyle: "italic", color: MUTED }}>
-            the art is hiding around town. go find it. go fight it.
-          </div>
-          <div style={{ fontSize: 15, color: TEXT_SECONDARY, marginTop: 4 }}>
-            no app. no sign-up. just eyes. clues + start date coming soon.
-          </div>
-        </div>
-        <a
-          href="sms:6146474554"
-          style={{
-            textDecoration: "none",
-            border: `1px solid ${LILAC}`,
-            color: LILAC,
-            fontSize: 15,
-            padding: "12px 22px",
-            whiteSpace: "nowrap",
-          }}
-        >
-          get clues first →
-        </a>
       </div>
 
       {/* footer */}

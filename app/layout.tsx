@@ -17,13 +17,13 @@ const courierPrime = Courier_Prime({
 });
 
 export const metadata: Metadata = {
-  title: "PRISM — Free Art Week for Teens",
+  title: "PRISM Art Week — Summer 2026",
   description:
-    "PRISM is a free art week for teens 13–19 in Canal Winchester, OH. Jul 13–17, Mon–Fri, 11am–2pm at David's UCC. No sign-up needed — everyone gets a free journal, attending enters you to win $50.",
+    "PRISM Art Week was a free week of art for teens 13–19 at David's UCC in Canal Winchester, OH, July 13–17, 2026. The program has ended for this year.",
   openGraph: {
-    title: "PRISM — Free Art Week for Teens",
+    title: "PRISM Art Week — Summer 2026",
     description:
-      "Free art week for teens 13–19. Jul 13–17 · Mon–Fri · 11am–2pm · David's UCC, Canal Winchester, OH. No sign-up needed.",
+      "A free week of art for teens 13–19. July 13–17, 2026 · David's UCC, Canal Winchester, OH. Wrapped for this year.",
     url: "https://prism.feelingsunplugged.com",
     siteName: "PRISM",
     type: "website",
