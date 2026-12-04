@@ -39,7 +39,7 @@ export async function POST(req: NextRequest) {
         to: ["drtarttphd@us-squared.org"],
         subject: `New PRISM interest: ${name}`,
         html: `
-          <h2>New PRISM art week interest submission</h2>
+          <h2>New PRISM interest submission</h2>
           <p><strong>Name:</strong> ${name}</p>
           <p><strong>Email:</strong> <a href="mailto:${email}">${email}</a></p>
         `,
@@ -66,13 +66,13 @@ export async function POST(req: NextRequest) {
         </div>
 
         <h1 style="font-size:32px;font-weight:900;letter-spacing:0.02em;margin:0 0 8px;color:#f2eefa;">PRISM</h1>
-        <p style="color:#9c92b0;font-size:14px;letter-spacing:0.12em;margin:0 0 28px;">FREE ART WEEK FOR TEENS</p>
+        <p style="color:#9c92b0;font-size:14px;letter-spacing:0.12em;margin:0 0 28px;">A FREE SUMMER PROGRAM FOR TEENS</p>
 
         <p style="font-size:16px;line-height:1.6;color:#f2eefa;margin:0 0 16px;">
           hey ${firstName} ✧
         </p>
         <p style="font-size:16px;line-height:1.6;color:#f2eefa;margin:0 0 16px;">
-          you're on the list. PRISM Art Week wrapped for 2026 — we'll email you if it comes back with new dates.
+          you're on the list. PRISM wrapped for summer 2026 — we'll email you if it comes back with new dates.
         </p>
         <p style="font-size:16px;line-height:1.6;color:#9c92b0;margin:0 0 28px;">
           no homework, no prep. nothing to do until then.
