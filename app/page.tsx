@@ -24,13 +24,13 @@ const STATS = [
 ];
 
 const NEEDS = [
-  { title: "other teens, in person", text: "not an activity. each other. they described their towns as empty and their friendships as all online." },
-  { title: "a way through the door", text: "the hard part was not the activity. it was showing up and being seen." },
-  { title: "words for what they feel", text: "negative words came easily. positive ones did not." },
-  { title: "to be seen as capable", text: "skills the adults around them did not know they had." },
-  { title: "permission to have a preference", text: "direct questions set off a search for the expected answer instead of the true one." },
-  { title: "words to hold a boundary", text: "the most useful thing we did all summer. they wrote a script and used it in their own lives." },
-  { title: "to be listened to, not questioned", text: "a place to process, not a place to get advice." },
+  { title: "other teens, in person", text: "not an activity. each other. they described their towns as empty and their friendships as all online.", quote: "I didn't see anybody at the park. Barely anybody is at the pool. Nobody's walking around outside." },
+  { title: "a way through the door", text: "the hard part was not the activity. it was showing up and being seen.", quote: "But then I have to show up and everybody has to see me — and what am I going to wear?" },
+  { title: "words for what they feel", text: "negative words came easily. positive ones did not.", quote: "It's nice to have a word that fits what you're feeling." },
+  { title: "to be seen as capable", text: "skills the adults around them did not know they had.", quote: "What if it's impossible for them to even notice?" },
+  { title: "permission to have a preference", text: "direct questions set off a search for the expected answer instead of the true one.", quote: "My brain when people ask me questions just goes into — what do they want to hear? Nothing happens." },
+  { title: "words to hold a boundary", text: "the most useful thing we did all summer. they wrote a script and used it in their own lives.", quote: "Thank you for caring about me. I'll take time to think and decide what's best for me." },
+  { title: "to be listened to, not questioned", text: "a place to process, not a place to get advice.", quote: "A safe space to talk about things in a way I don't feel like I have anywhere else." },
 ];
 
 const WORKED = [
@@ -279,7 +279,7 @@ export default function PrismPage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 18, maxWidth: 760 }}>
           {NEEDS.map((need, i) => (
-            <div key={need.title} style={{ display: "flex", gap: 16 }}>
+            <div key={need.title} style={{ display: "flex", gap: 16, marginBottom: 6 }}>
               <div style={{ color: LILAC, fontSize: 15, minWidth: 28 }}>0{i + 1}</div>
               <div>
                 <div style={{ fontSize: "clamp(17px,2.4vw,21px)", color: TEXT, fontWeight: 700 }}>
@@ -287,6 +287,19 @@ export default function PrismPage() {
                 </div>
                 <div style={{ fontSize: 15, color: MUTED, lineHeight: 1.6, marginTop: 4 }}>
                   {need.text}
+                </div>
+                <div
+                  style={{
+                    fontSize: 16,
+                    fontStyle: "italic",
+                    color: TEXT_SECONDARY,
+                    lineHeight: 1.6,
+                    marginTop: 10,
+                    paddingLeft: 14,
+                    borderLeft: `2px solid ${LILAC}`,
+                  }}
+                >
+                  &ldquo;{need.quote}&rdquo;
                 </div>
               </div>
             </div>
@@ -339,7 +352,8 @@ export default function PrismPage() {
             these numbers come from the program director&apos;s count, checked against session
             recordings. there was no sign-in sheet. no before-and-after survey was given, so we
             are not claiming measured change in anyone. evaluation by Measurement Ally,
-            September 2026. no young person is named or identifiable here.
+            September 2026. the quotes are teens&apos; own words, lightly cleaned up. no young person is named or
+            identifiable here.
           </div>
         </div>
         <a
